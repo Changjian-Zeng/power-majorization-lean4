@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalization or the accompanying results, please cite it as below."
+title: "Exact Characterization and Convexity of Multiple-Copy Majorization Sets (Lean 4 Formalization)"
+type: software
+authors:
+  - family-names: "Zeng"
+    given-names: "Changjian"
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/Changjian-Zeng/power-majorization-lean4"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-27"
+keywords:
+  - majorization
+  - multiple-copy majorization
+  - Blackwell dominance
+  - statistical experiments
+  - quantum entanglement
+  - Lean 4
