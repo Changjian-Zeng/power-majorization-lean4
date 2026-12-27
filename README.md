@@ -5,6 +5,8 @@
 ![Axioms: Standard 3](https://img.shields.io/badge/Axioms-propext%20%7C%20Classical.choice%20%7C%20Quot.sound-brightgreen)
 ![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-lightgrey)
 
+**[Read Paper 1 (PDF)](https://github.com/Changjian-Zeng/quantum-statistical-experiments-lean4/blob/main/papers/Paper1.pdf)** · [Series overview](https://github.com/Changjian-Zeng/quantum-statistical-experiments-lean4/blob/main/papers/Overview.pdf) · [All four papers and their proofs](https://github.com/Changjian-Zeng/quantum-statistical-experiments-lean4/tree/main/papers)
+
 A standalone, zero-`sorry`, pure-Mathlib Lean 4 formalization establishing:
 
 1. **Exact Large-Sample Blackwell Dominance for Finite Classical Binary Experiments** (including non-generic endpoints, zero coordinates, arbitrary irrational log-likelihood-ratio steps, and unequal supports);
@@ -48,4 +50,4 @@ lake env lean PowerMajorization/Audit.lean
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE).
+The Lean code is licensed under the [Apache License, Version 2.0](LICENSE). The linked manuscripts and overview are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
