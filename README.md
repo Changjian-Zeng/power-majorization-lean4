@@ -7,6 +7,8 @@
 
 **[Read Paper 1 (PDF)](https://github.com/Changjian-Zeng/quantum-statistical-experiments-lean4/blob/main/papers/Paper1.pdf)** · [Series overview](https://github.com/Changjian-Zeng/quantum-statistical-experiments-lean4/blob/main/papers/Overview.pdf) · [All four papers and their proofs](https://github.com/Changjian-Zeng/quantum-statistical-experiments-lean4/tree/main/papers)
 
+**Preprint DOI** · [10.5281/zenodo.25693226](https://doi.org/10.5281/zenodo.25693226) · **Software DOI** · [10.5281/zenodo.25693197](https://doi.org/10.5281/zenodo.25693197)
+
 A standalone, zero-`sorry`, pure-Mathlib Lean 4 formalization establishing:
 
 1. **Exact Large-Sample Blackwell Dominance for Finite Classical Binary Experiments** (including non-generic endpoints, zero coordinates, arbitrary irrational log-likelihood-ratio steps, and unequal supports);
